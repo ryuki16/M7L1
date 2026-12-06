@@ -1,0 +1,4 @@
+0 Sampah Organik
+1 Sampah Anorganik
+2 Sampah B3
+3 Sampah Residu
